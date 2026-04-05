@@ -1,0 +1,12 @@
+package-as: CraftingOrdersQOL
+
+ignore:
+  - .claude
+  - .github
+  - .vscode
+  - .gitignore
+  - media
+  - scripts
+  - README.md
+  - LICENSE
+  - CLAUDE.md

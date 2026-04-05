@@ -1,0 +1,13 @@
+## Interface: 120001
+## Title: Crafting Orders QOL
+## Notes: Adds quality of life options for the Crafting Orders, including a wider frame, a wider categories panel, and persistent default filters.
+## IconTexture: Interface\Icons\INV_Tabard_CraftingOrder_C_01
+## Author: Collin Stevens
+## Version: @project-version@
+## X-Website: https://github.com/collinstevens/CraftingOrdersQOL
+## X-Curse-Project-ID: 1505209
+## X-Wago-ID: BNBmvMGx
+## SavedVariables: CraftingOrdersQOLDB
+
+CraftingOrdersQOL.lua
+Settings.lua
